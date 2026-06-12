@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Truewerk Data Architecture — Diagrams</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: #f7f8fc;
+      color: #1a1f36;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e2e6ef;
+      border-radius: 16px;
+      padding: 2rem;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 4px 24px rgba(30, 39, 73, 0.06);
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 0.35rem; color: #1e2749; }
+    p { font-size: 0.9rem; color: #5c6378; margin-bottom: 1.5rem; line-height: 1.5; }
+    a {
+      display: block;
+      text-decoration: none;
+      color: #1a1f36;
+      background: #f3effa;
+      border: 1px solid #e2e6ef;
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      margin-bottom: 0.75rem;
+      transition: 0.2s;
+    }
+    a:hover { border-color: #6b4fa0; transform: translateY(-1px); }
+    a strong { display: block; font-size: 0.95rem; color: #6b4fa0; margin-bottom: 0.2rem; }
+    a span { font-size: 0.8rem; color: #5c6378; }
+    .brand { text-align: center; margin-top: 1.25rem; font-size: 0.75rem; color: #9aa3b8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Truewerk Data Architecture</h1>
+    <p>Select a diagram to view. Both open in your browser — no login required.</p>
+    <a href="truewerk-pulse-architecture.html">
+      <strong>Architecture Overview</strong>
+      <span>4-stage data architecture: ingestion → dashboards → IQ → AI</span>
+    </a>
+    <a href="truewerk-lineage.html">
+      <strong>Model Lineage (Interactive)</strong>
+      <span>Click any source platform to drill into staging → presentation models</span>
+    </a>
+    <div class="brand">Saras · Truewerk · Temporary client preview</div>
+  </div>
+</body>
+</html>
